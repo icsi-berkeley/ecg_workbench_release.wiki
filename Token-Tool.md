@@ -16,10 +16,18 @@ To use the Token Tool, you first need to open the view. This is done by navigati
 
 Let's say you want to add a new type of action to your system, such as the word _dash_. First enter the token _lemma_ and select the "parent type":
 
-![Final View](https://github.com/icsi-berkeley/ecg_workbench_release/blob/master/docs/self_motiontype.png)
+![Selecting a Parent Type](https://github.com/icsi-berkeley/ecg_workbench_release/blob/master/docs/self_motiontype.png)
 
 Then select the ontology file and token file you want to add this new token information to; by default, these will be set to the first value in the corresponding entry in the preferences file.
 
-Then, you'll want to 
+Then, you'll want to select the role to modify. In the image below, we've selected the `self.m.actionary` role, and set the value to `@dash`. 
 
-![Final View](https://github.com/icsi-berkeley/ecg_workbench_release/blob/master/docs/dash.png)
+![Selecting role to modify](https://github.com/icsi-berkeley/ecg_workbench_release/blob/master/docs/dash.png)
+
+In this case, the application may not know what `@dash` means, so we can also set an _application mapping_, which produces a file as seen below. In the resulting n-tuple, `@dash` will be mapped onto `move`. 
+
+![Robot mappings](https://github.com/icsi-berkeley/ecg_workbench_release/blob/master/docs/robotmaps.png)
+
+We can also modify other roles, such as `self.m.speed`. Parameterizing the action like so will affect how the action-side (Problem Solver) carries out the action; in this case, we've defined _dash_ to mean: "Use the same motor routine as you would for _move_, but do this faster."
+
+![Speed role](https://github.com/icsi-berkeley/ecg_workbench_release/blob/master/docs/speed.png)
