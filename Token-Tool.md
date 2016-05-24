@@ -6,8 +6,14 @@ The Token Tool is a GUI that allows a user to easily add vocabulary to an ECG gr
 ***
 # Opening the Tool
 
-To use the Token Editor, you first need to open the view. This is done by navigating to _Window –> Open View –> Other_, and then selecting the _Token Adder_ view under the _Token_ folder (see figure below).
+To use the Token Tool, you first need to open the view. This is done by navigating to _Window –> Open View –> Other_, and then selecting the _Token Adder_ view under the _Token_ folder (see figure below).
 
 ![Open View 1](https://github.com/icsi-berkeley/ecg_workbench_release/blob/master/docs/docs-view1.png)
 
 ![Open View 2](https://github.com/icsi-berkeley/ecg_workbench_release/blob/master/docs/docs-view2.png)
+
+# Defining a Token
+
+Let's say you want to add a new type of action to your system, such as the word _dash_. 
+
+![Final View](https://github.com/icsi-berkeley/ecg_workbench_release/blob/master/docs/docs-view1.png)
