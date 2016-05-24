@@ -16,4 +16,4 @@ To use the Token Tool, you first need to open the view. This is done by navigati
 
 Let's say you want to add a new type of action to your system, such as the word _dash_. 
 
-![Final View](https://github.com/icsi-berkeley/ecg_workbench_release/blob/master/docs/docs-view1.png)
+![Final View](https://github.com/icsi-berkeley/ecg_workbench_release/blob/master/docs/dash.png)
