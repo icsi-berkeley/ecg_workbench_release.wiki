@@ -2,4 +2,12 @@ The Token Tool is a GUI that allows a user to easily add vocabulary to an ECG gr
 
 ![Token Tool](https://github.com/icsi-berkeley/ecg_workbench_release/blob/master/docs/token_tool.png)
 
-A major new addition to the new ECG Analyzer and ECG Workbench is the addition of the type/token system. Previously, all words had to be defined as lexical constructions, including any morphological variants of a particular lexeme; this required a great number of lexical constructions, which put a heavy computational processing burden on the Analyzer. In this new version, much of the morphology is handled by a morphological pre-processor. Similarly, the need for lexical constructions has been reduced by the introduction of the type/token system.
+
+***
+# Opening the Tool
+
+To use the Token Editor, you first need to open the view. This is done by navigating to _Window –> Open View –> Other_, and then selecting the _Token Adder_ view under the _Token_ folder (see figure below).
+
+![Open View 1](https://github.com/icsi-berkeley/ecg_workbench_release/blob/master/docs/docs-view1.png)
+
+![Open View 2](https://github.com/icsi-berkeley/ecg_workbench_release/blob/master/docs/docs-view2.png)
