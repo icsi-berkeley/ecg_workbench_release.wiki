@@ -27,7 +27,7 @@ Then, press the white arrow in the green circle (the "playback" arrow). This ins
 
 The ECG Workbench will automatically produce a visualization of the SemSpec. By default, this will take you to a text-based description of the SemSpec:
 
-![(Text SemSpec for "John saw the box")](https://github.com/icsi-berkeley/framework_code/blob/master/docs/semspec_original.png)
+![(Text SemSpec for "John saw the box")](https://github.com/icsi-berkeley/ecg_workbench_release/blob/master/docs/semspec_original.png)
 
 However, you can open up the graphical visualization by clicking on the other tabs at the bottom. Each tab displays a different interpretation or "parse" of the utterance. An excerpt of the graphical visualization is below:
 
