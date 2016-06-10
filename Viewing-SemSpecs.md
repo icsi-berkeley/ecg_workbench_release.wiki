@@ -32,3 +32,5 @@ The ECG Workbench will automatically produce a visualization of the SemSpec. By 
 However, you can open up the graphical visualization by clicking on the other tabs at the bottom. Each tab displays a different interpretation or "parse" of the utterance. An excerpt of the graphical visualization is below:
 
 ![(Sample SemSpec for "John saw the box")](https://github.com/icsi-berkeley/framework_code/blob/master/docs/semspec_see.png)
+
+The red highlighted boxes demonstrate co-indexed elements. To see all the co-indexed elements of a slot, click the box next to it, and they will appear in red.
