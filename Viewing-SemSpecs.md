@@ -14,8 +14,21 @@ If it's not open, you can open the View by going to _Window --> Open View --> An
 
 ![(Display for opening view)](https://github.com/icsi-berkeley/ecg_workbench_release/blob/master/docs/open_view.png)
 
+## Parsing a sentence
+
+To parse a sentence, simply enter text in the text box (above, the sentence "John saw the box" is entered). Alternatively, you can select a sentence from the set of "example sentences", which are those found in the [preferences file](https://github.com/icsi-berkeley/ecg_grammars/wiki/Preferences-File#example-sentences).
+
+![(Example sentences)](https://github.com/icsi-berkeley/ecg_workbench_release/blob/master/docs/examples.png)
+
+Then, press the white arrow in the green circle (the "playback" arrow). This instructs the ECG Analyzer to produce a SemSpec of the sentence.
+
 
 ## Viewing the final SemSpec
 
+The ECG Workbench will automatically produce a visualization of the SemSpec. By default, this will take you to a text-based description of the SemSpec:
+
+![(Text SemSpec for "John saw the box")](https://github.com/icsi-berkeley/framework_code/blob/master/docs/semspec_original.png)
+
+However, you can open up the graphical visualization by clicking on the other tabs at the bottom. Each tab displays a different interpretation or "parse" of the utterance. An excerpt of the graphical visualization is below:
 
 ![(Sample SemSpec for "John saw the box")](https://github.com/icsi-berkeley/framework_code/blob/master/docs/semspec_see.png)
