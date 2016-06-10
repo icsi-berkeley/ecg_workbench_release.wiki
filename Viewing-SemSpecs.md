@@ -6,7 +6,11 @@ The ECG Analyzer takes an input utterance and outputs a structured semantic anal
 
 ## Opening the Analyzer View
 
-To open the Analyzer view, go to _Window --> Open View --> Analyzer_.
+By default, the Analyzer window should already be open at the top of the ECG Workbench display. The view looks like this:
+
+![(Analyzer view)](https://github.com/icsi-berkeley/ecg_workbench_release/blob/master/docs/analyzer_view.png).
+
+If it's not open, you can open the View by going to _Window --> Open View --> Analyzer_.
 
 ![(Display for opening view)](https://github.com/icsi-berkeley/ecg_workbench_release/blob/master/docs/open_view.png)
 
