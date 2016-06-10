@@ -14,7 +14,7 @@ To use the Token Tool, you first need to open the view. This is done by navigati
 
 # Defining a Token
 
-Let's say you want to add a new type of action to your system, such as the word _dash_. First enter the token _lemma_ and select the "parent type":
+Let's say you want to add a new kind of action to your system, such as the word _dash_. First enter the token _lemma_ and select the "parent type":
 
 ![Selecting a Parent Type](https://github.com/icsi-berkeley/ecg_workbench_release/blob/master/docs/self_motiontype.png)
 
