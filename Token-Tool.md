@@ -1,4 +1,4 @@
-The Token Tool is a GUI that allows a user to easily add vocabulary to an ECG grammar, as well as link the ontologies between the [language and action sides](https://github.com/icsi-berkeley/ecg_framework_code/wiki) of a given application.
+The Token Tool is a GUI that allows a user to easily add vocabulary to an ECG grammar, as well as linking the ontologies between the [language and action sides](https://github.com/icsi-berkeley/ecg_framework_code/wiki) of a given application.
 
 ![Token Tool](https://github.com/icsi-berkeley/ecg_workbench_release/blob/master/docs/token_tool.png)
 
