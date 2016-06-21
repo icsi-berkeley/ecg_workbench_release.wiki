@@ -2,6 +2,8 @@ The ECG Workbench is a tool for viewing and editing [ECG grammars](https://githu
 
 ![ECG Workbench](https://github.com/icsi-berkeley/ecg_workbench_release/blob/master/docs/ecg_workbench.png)
 
+The tool is based on the Eclipse application, and was created by Luca Gilardi. 
+
 ***
 
 # System Requirements
