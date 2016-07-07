@@ -12,4 +12,4 @@ We have tested the ECG Workbench on various machines, and have found that a 2-GB
 
 Most testing and grammar development is done on 16-GB Windows machines, but we have also run it on smaller machines (4-GB and 8-GB). 
 
-Note that the rest of the system is not as computationally intensive as the application, and should still run on smaller machines. 
+Note that the rest of the system is not as computationally intensive as the workbench, and should still run on smaller machines. 
