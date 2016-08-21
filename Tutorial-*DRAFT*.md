@@ -9,7 +9,12 @@ Vivek Raghuram: [vivek.raghuram@berkeley.edu](mailto:vivek.raghuram@berkeley.edu
 
 ## Introduction
 
-How to download and set up and launch the WB. (Eclipse ref.)
+Begin by downloading this [workbench release](https://github.com/icsi-berkeley/ecg_workbench_release/releases/tag/2.0) and then a copy
+of the [ecg_grammars repository](https://github.com/icsi-berkeley/ecg_grammars).
+Unzip the workbench release and open the appropriate version of the workbench
+for your operating system. For now, you will need
+[Java 6](http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html)
+to run the ECG2 workbench.
 
 ## Loading a Grammar
 
