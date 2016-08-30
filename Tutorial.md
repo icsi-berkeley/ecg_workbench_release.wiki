@@ -1,7 +1,5 @@
 # ECG2 Workbench Tutorial
 
-(V1.0, draft)
-
 Jerome Feldman:
 [*feldman@icsi.berkeley.edu*](mailto:feldman@icsi.berkeley.edu)
 
@@ -87,7 +85,7 @@ Figure 2. SemSpec Structure of “robot1 moved a box.”
 
 The ECG2 treatment of vocabulary is much more general and powerful than
 in previous releases. One important addition is the inclusion of the
-Celex (ref) morphological pre-processor; Celex data mapping
+[Celex](https://catalog.ldc.upenn.edu/ldc96l14) morphological pre-processor; Celex data mapping
 morphological variations of a lemma is stored in a .ecgmorph file, and
 tables mapping this information onto ECG2 constraints are stored in the
 file &lt;grammar&gt;.morph. Celex plus a type-token mechanism described
@@ -204,7 +202,7 @@ Figure 6. Importing Grammar Packages
 
 ## Some Other Useful Functions
 
-The Workbench is derived from the powerful Eclipse (ref) system and has
+The Workbench is derived from the powerful [Eclipse](https://www.eclipse.org/home/index.php) system and has
 many of its capabilities, but most of these are not important here.
 Referring to the top menu bar ( in all figures), the File, Edit, Search,
 and Help tabs are all standard. We used *Grammar| Open Preferences File*
