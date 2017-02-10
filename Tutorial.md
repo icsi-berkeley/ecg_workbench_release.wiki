@@ -101,7 +101,7 @@ of retargeting are discussed in our
 
 We will start with vocabulary in the Analyzer, which is simpler. Figure
 3 is a screen dump derived from Figure 1, by first clicking the Lexicon
-box above the narrow window. If the window is not visible the go to Window > Open View > Other... and then select the Lexicon viewer under the token folder. This opens a tree structure over the
+box above the narrow window. If the Lexicon box is not visible the go to Window > Open View > Other... and then select the Lexicon viewer under the token folder. This opens a tree structure over the
 vocabulary of and we then expanded the entries for “box” as a token of
 the type ContainerNoun and “robot” as a token of the type SentientNoun.
 All of the grammar rules for open-class items (nouns, verbs, adjectives)
