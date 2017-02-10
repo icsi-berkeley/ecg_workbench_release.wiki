@@ -141,7 +141,7 @@ items. Shared items provide the direct link between concepts on language
 side and related concepts on the App side. The details on how this
 happens will be discussed below and in the page on the
 [Token Tool](https://github.com/icsi-berkeley/ecg_workbench_release/wiki/Token-Tool).
-Unshared ontology items are used for internally, for example in this entry about halfway
+Unshared ontology items are used internally, for example in this entry about halfway
 down the screen: (**type** grammaticalValues **sub** unshared
 enumeration). A bit further down we find (**type** genderValues **sub**
 grammaticalValues) and a subcase (**type** male **sub** genderValues).
